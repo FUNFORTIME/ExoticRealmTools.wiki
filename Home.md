@@ -1,1 +1,1 @@
-Welcome to the ExoticRealmTools wiki!
+欢迎来到千星奇域资源库Wiki，此处主要展示每日更新内容
