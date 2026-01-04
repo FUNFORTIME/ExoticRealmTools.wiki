@@ -5,6 +5,18 @@
 ## 📅 项目日报
 
 <details open>
+<summary><strong>2026年</strong></summary>
+
+<details close>
+<summary>一月 (2026-1)</summary>
+
+  - [[2026-01-04|20260104日报]]
+
+</details>
+
+</details>
+
+<details open>
 <summary><strong>2025年</strong></summary>
 
 <details close>
