@@ -16,7 +16,7 @@
 
 </details>
 
-<details open>
+<details close>
 <summary><strong>2025年</strong></summary>
 
 <details close>
